@@ -1,0 +1,81 @@
+*{
+    box-order:box-order;
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: rgb(36, 35, 35);
+    color:white;
+}
+.game-container{
+    background-color: black;
+    margin:30px;
+    height:430px;
+    width:350px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 10px 10px 10px white, 10px 10px 10px rgb(34, 22, 4)  ;
+}
+.tittle{
+    padding-top:30px;
+    line-height:2;
+}
+.tittle h2{
+    font-weight: bolder;
+    font-size: 30px;
+}
+.tittle h3{
+    color:rgb(253, 7, 253);
+    font-weight: bolder;
+    font-size: 25px;
+}
+.ox{
+    justify-content: center;
+    padding:15px;
+    display: flex;
+    gap:30px;
+}
+.ox p{
+    color:black;
+    background-color: rgb(10, 182, 235);
+    width:40px;
+    height:25px;
+    border-radius: 5px;
+    box-shadow:5px 3px 8px rgb(199, 99, 199), 3px 3px 5px  rgb(10, 182, 235);
+}
+.grid{
+    justify-content: center;
+    display:grid;
+    grid-template-columns: 50px 50px 50px;
+    grid-template-rows: 50px 50px 50px;
+    gap:10px;
+    grid-template-areas: 
+    "box1 box2 box3"
+    "box4 box5 box6"
+    "box7 box8 box9";
+    padding-bottom: 10px;
+}
+.gri{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px white;
+}
+.grid div:hover{
+    transform:scale(1.1)
+}
+.game-container .button{
+    font-weight: bolder;
+    color:black;
+    border-radius: 5px;
+    margin:10px;
+    margin-left:20px;
+    width:170px;
+    background-color:rgb(66, 197, 236);
+    text-align: center;
+}
+@media(min-width:1020px){
+    .game-container{
+        justify-content:center;
+        margin-left: 350px;
+    }
+}
