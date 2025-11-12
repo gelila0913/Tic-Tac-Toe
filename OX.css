@@ -10,7 +10,7 @@ body{
 .game-container{
     background-color: black;
     margin:30px;
-    height:430px;
+    height:480px;
     width:350px;
     border-radius: 30px;
     text-align: center;
@@ -59,6 +59,11 @@ body{
     background-color: white;
     border-radius: 10px;
     box-shadow: 2px 2px 3px white;
+    font-size:35px;
+    font-weight: bolder;
+    color:black;
+    cursor:pointer;
+
 }
 .grid div:hover{
     transform:scale(1.1)
